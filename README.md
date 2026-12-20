@@ -1,16 +1,16 @@
-## Hi there 👋
+### Rust & Security Developer — Cryptography · Local LLM
 
-<!--
-**Ruben-Rust1/Ruben-Rust1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **secure systems that run without cloud dependency**.
 
-Here are some ideas to get you started:
+- Ed25519 signatures, Blake3 audit chains, verified entrypoints
+- Local LLM orchestration (7B-class models, fully offline)
+- Python + Rust hybrid systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📦 **[rust-secure-bus](https://github.com/Ruben-Rust1/rust-secure-bus)** — signed message bus with Blake3 audit chain
+
+---
+
+**Currently building** — *private, sector: security & audit*
+
+**Available for:** freelance Rust / crypto / local LLM missions
+**Location:** Abidjan, Côte d'Ivoire · French & English
